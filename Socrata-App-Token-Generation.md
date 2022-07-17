@@ -3,6 +3,9 @@ Loading data that is made available by Socrata requires an application token in 
 ```
 > import openpolicedata as opd
 > src = opd.Source("Virginia")
+> src.datasets["DataType"]  # An app token is needed if the requested DataType is Socrata
+0    Socrata
+Name: DataType, dtype: object
 > t = src.load_from_url(2020, agency="Henrico Police Department")
 WARNING:root:Requests made without an app_token will be subject to strict throttling limits.
 ```
